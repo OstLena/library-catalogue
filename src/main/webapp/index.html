@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Catalogue</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+    <h1 class="header__title">📚 Library Catalogue</h1>
+    <div class="header__controls">
+        <input type="text" class="search" placeholder="Search by title or author">
+        <select class="filter">
+            <option value="">All Genres</option>
+            <option value="fiction">Fiction</option>
+            <option value="nonfiction">Non-fiction</option>
+            <option value="fantasy">Fantasy</option>
+            <option value="science">Science</option>
+        </select>
+    </div>
+</header>
+
+<main class="catalogue">
+    <div class="book-card" data-genre="fiction">
+        <img src="images/Fight_club.jpg" alt="Fight Club over" class="book-card__image">
+        <h2 class="book-card__title">Fight Club</h2>
+        <p class="book-card__author">Chuck Palahniuk</p>
+        <button class="book-card__btn">More Info</button>
+    </div>
+
+    <div class="book-card" data-genre="science">
+        <img src="images/brief_history_of_time.jpg" alt="A Brief History of Time cover" class="book-card__image">
+        <h2 class="book-card__title">A Brief History of Time</h2>
+        <p class="book-card__author">Stephen Hawking</p>
+        <button class="book-card__btn">More Info</button>
+    </div>
+
+    <div class="book-card" data-genre="fantasy">
+        <img src="images/Harry_Potter.jpg" alt="Harry Potter cover" class="book-card__image">
+        <h2 class="book-card__title">Harry Potter and the Philosopher’s Stone</h2>
+        <p class="book-card__author">J.K. Rowling</p>
+        <button class="book-card__btn">More Info</button>
+    </div>
+</main>
+
+<div class="modal hidden">
+    <div class="modal__content">
+        <span class="modal__close">&times;</span>
+        <h2 class="modal__title"></h2>
+        <p class="modal__details"></p>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>&copy; 2025 Library Catalogue | Designed by Lena</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
